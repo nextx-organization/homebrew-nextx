@@ -10,23 +10,23 @@ class Gymmaster < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nextx-organization/gymmaster-cli/releases/download/v0.6.0/gymmaster-darwin-arm64.tar.gz"
-      sha256 "56d527d36e344e4bbd5d98966e0001a9edee235b81f36145b8d7988493bc4134"
+      url "https://github.com/nextx-organization/gymmaster-cli/releases/download/v0.7.0/gymmaster-darwin-arm64.tar.gz"
+      sha256 "6733fa4516e830f1af8bbbaa22c981e997d5fa0ae03d7a8bb89014ec9becb5c8"
     end
     on_intel do
-      url "https://github.com/nextx-organization/gymmaster-cli/releases/download/v0.6.0/gymmaster-darwin-x64.tar.gz"
-      sha256 "d4c2d938760a14fb95e209ef17bd3ce66a578d2d79cba9c44d5d169544274b3b"
+      url "https://github.com/nextx-organization/gymmaster-cli/releases/download/v0.7.0/gymmaster-darwin-x64.tar.gz"
+      sha256 "38a63351f00d50f003b583c881a121289ab676e8ae69048153ee14156802a4af"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nextx-organization/gymmaster-cli/releases/download/v0.6.0/gymmaster-linux-arm64.tar.gz"
-      sha256 "c661e191c5dcedeb4cc7402f6058738dc7488c03551c7a5242c71ba0febb60a8"
+      url "https://github.com/nextx-organization/gymmaster-cli/releases/download/v0.7.0/gymmaster-linux-arm64.tar.gz"
+      sha256 "00c73f4283b351428bc30a26625e539ca326345d6444820a597d902235a627dd"
     end
     on_intel do
-      url "https://github.com/nextx-organization/gymmaster-cli/releases/download/v0.6.0/gymmaster-linux-x64.tar.gz"
-      sha256 "bdce48ed0ff68044328ef5f5f3fb2cb56c83e16eb2a393b4e3e886848695005d"
+      url "https://github.com/nextx-organization/gymmaster-cli/releases/download/v0.7.0/gymmaster-linux-x64.tar.gz"
+      sha256 "736a8b5a04cdf3f0f3e613f167fa66a00a88c5c522b1d2e1c73e2562400c66d6"
     end
   end
 
