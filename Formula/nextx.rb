@@ -10,23 +10,23 @@ class Nextx < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nextx-organization/nextx-cli/releases/download/v0.7.0/nextx-darwin-arm64.tar.gz"
-      sha256 "447025b291be645cebb0c8c0c23811d0693ccaa2f00e06ce7e493c9776c351d4"
+      url "https://github.com/nextx-organization/nextx-cli/releases/download/v0.7.1/nextx-darwin-arm64.tar.gz"
+      sha256 "1e55e8aad20bc5a49e5e41c8966a22beb4d77effeab0531188c5fd99df1d6ad5"
     end
     on_intel do
-      url "https://github.com/nextx-organization/nextx-cli/releases/download/v0.7.0/nextx-darwin-x64.tar.gz"
-      sha256 "fd56b13b9efac0aed9c6125a3118b919cee90f95ba79affe20f02962273d5eb1"
+      url "https://github.com/nextx-organization/nextx-cli/releases/download/v0.7.1/nextx-darwin-x64.tar.gz"
+      sha256 "66a7b1dd8da215df7333acbe09e3956056addb9a48740764c4869c45916a7641"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nextx-organization/nextx-cli/releases/download/v0.7.0/nextx-linux-arm64.tar.gz"
-      sha256 "32cb5e1bfbb581d7a9da3a5ccf7ed2447dd75f5482193e6f6e8141aa2102300f"
+      url "https://github.com/nextx-organization/nextx-cli/releases/download/v0.7.1/nextx-linux-arm64.tar.gz"
+      sha256 "506dbb2ddec77ef09d86a030201de2329876d030d1050f8bd27da29450520b34"
     end
     on_intel do
-      url "https://github.com/nextx-organization/nextx-cli/releases/download/v0.7.0/nextx-linux-x64.tar.gz"
-      sha256 "eaec8ca86f5b3fa5368ce9eb6c24105fc4f7960268d47e1caed180e925f4fc15"
+      url "https://github.com/nextx-organization/nextx-cli/releases/download/v0.7.1/nextx-linux-x64.tar.gz"
+      sha256 "b05e596e806d6ba224ce0802037436ca1ca75c469789fff9f6288e07af103803"
     end
   end
 
